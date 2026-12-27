@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Ismail 👋
 
-<!--
-**ismailsaid2001/ismailsaid2001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI engineer and data scientist in Grenoble, France.** I build LLM agents, RAG systems and forecasting pipelines, and I take them from notebook to production.
 
-Here are some ideas to get you started:
+I currently work on AI and data at [OuiLink](https://ouilink.fr), a food-tech B2B SaaS company. I also take on freelance projects in AI, automation and web platforms.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work on
+
+| Area | What I build |
+| --- | --- |
+| **LLM agents and RAG** | Tool-using assistants, document question answering, human-in-the-loop workflows |
+| **Applied machine learning** | Demand forecasting, product classification, fine-tuning of small models |
+| **Automation and products** | APIs, CRM integrations, dashboards and full web platforms |
+
+## Tech stack
+
+* **AI:** Python, LangGraph, CrewAI, scikit-learn, QLoRA fine-tuning, MLflow
+* **Backend and data:** FastAPI, PostgreSQL, Docker
+* **Web:** TypeScript, Angular, NestJS
+
+## Selected public projects
+
+* [**agent-autoclassifier**](https://github.com/ismailsaid2001/agent-autoclassifier): give it a tabular dataset and a target column, and it prepares the features, trains a classifier and logs every run in MLflow. Served with FastAPI and Docker.
+* [**Trajectory learning with PINNs**](https://github.com/ismailsaid2001/Apprentissage-de-trajectoire-et-suivi-optimis-dans-un-espace-2D-simul-): physics-informed neural networks that predict a shuttlecock's path from noisy, incomplete data.
+* [**Hackathons-Notebooks**](https://github.com/ismailsaid2001/Hackathons-Notebooks): my notebooks from AI competitions, including Zindi, IndabaX and DataQuest.
+
+Most of my recent work lives in private company repositories. I'm happy to walk you through it on a call.
+
+## Background
+
+* Engineering degree, INSAT Tunis (networks and telecommunications, data science track)
+* Master's degree in computer science, Université Grenoble Alpes
+* Microsoft Certified: Azure AI Apps and Agents Developer Associate (AI-103)
+* Previously: Tellem.ai (agentic content pipelines), LegalPlace (legal RAG), Wecraft-uvey (OCR pipeline)
+
+## Get in touch
+
+📫 [saidismail581@gmail.com](mailto:saidismail581@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ismailsaid)
