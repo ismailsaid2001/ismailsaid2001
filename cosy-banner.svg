@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-labelledby="t d">
 <title id="t">Ismail Said, AI engineer and data scientist</title>
-<desc id="d">A cosy desk at night: snow falls outside the window, a mug steams, a lamp glows and a cat sleeps beside a laptop.</desc>
+<desc id="d">A cosy desk at night: snow falls outside the window, a big cup of coffee steams in front of a laptop, a lamp glows and a cat sleeps.</desc>
 <defs>
 <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2b2140"/><stop offset="1" stop-color="#4a2f45"/></linearGradient>
 <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121a3a"/><stop offset="1" stop-color="#56659f"/></linearGradient>
@@ -13,8 +13,10 @@ text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
 .glow{animation:glow 5s ease-in-out infinite}
 .snow{fill:#fff;animation:fall 9s linear infinite}
 .s2{animation-duration:13s;opacity:.6}
-.steam{fill:none;stroke:#fff;stroke-width:4;stroke-linecap:round;opacity:0;animation:steam 4s ease-in-out infinite}
-.st2{animation-delay:1.3s}.st3{animation-delay:2.6s}
+.steam{fill:none;stroke:#fff;stroke-width:10;stroke-linecap:round;opacity:0;animation:steam 6s ease-in-out infinite}
+.st2{animation-delay:2s}.st3{animation-delay:4s}
+.heart{transform-origin:810px 275px;animation:beat 3s ease-in-out infinite}
+.ripple{transform-origin:810px 205px;animation:ripple 4s ease-out infinite}.r2{animation-delay:2s}
 .breath{transform-origin:1010px 292px;animation:breath 4s ease-in-out infinite}
 .tail{transform-origin:1072px 284px;animation:tail 6s ease-in-out infinite}
 .z{fill:#ffe3bd;font-weight:700;opacity:0;animation:zed 5s ease-out infinite}
@@ -25,7 +27,9 @@ text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
 .k2{animation-delay:1.5s}
 @keyframes glow{50%{opacity:.72}}
 @keyframes fall{to{transform:translateY(190px)}}
-@keyframes steam{0%{opacity:0;transform:translateY(8px)}40%{opacity:.6}100%{opacity:0;transform:translateY(-22px)}}
+@keyframes steam{0%{opacity:0;transform:translateY(16px)}35%{opacity:.6}100%{opacity:0;transform:translateY(-46px)}}
+@keyframes beat{50%{transform:scale(1.08)}}
+@keyframes ripple{0%{opacity:0;transform:scale(.3)}30%{opacity:.8}100%{opacity:0;transform:scale(1)}}
 @keyframes breath{50%{transform:scale(1.015,1.05)}}
 @keyframes tail{50%{transform:rotate(-9deg)}}
 @keyframes zed{0%{opacity:0;transform:translate(0,8px)}35%{opacity:.9}100%{opacity:0;transform:translate(16px,-28px)}}
@@ -35,6 +39,7 @@ text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
 </style>
 <g clip-path="url(#card)">
 <rect width="1200" height="360" fill="url(#wall)"/>
+<g transform="translate(-90 0)">
 <!-- window -->
 <rect x="588" y="32" width="264" height="204" rx="10" fill="#8a5a44"/>
 <g clip-path="url(#pane)">
@@ -48,20 +53,22 @@ text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
 </g>
 <path d="M717 44h6v180h-6zM600 131h240v6H600z" fill="#8a5a44"/>
 <rect x="578" y="232" width="284" height="12" rx="4" fill="#a56f52"/>
+</g>
+<g transform="translate(35 0)">
 <!-- lamp -->
 <circle class="glow" cx="930" cy="150" r="190" fill="url(#glow)"/>
 <path d="M927 148h6v146h-6z" fill="#c99a6b"/><ellipse cx="930" cy="296" rx="32" ry="7" fill="#c99a6b"/>
 <path d="M906 92h48l24 62h-96z" fill="#ffcf87"/>
+</g>
 <!-- desk -->
 <rect y="296" width="1200" height="64" fill="#6e4536"/><rect y="296" width="1200" height="7" fill="#96604a"/>
+<g transform="translate(-90 0)">
 <!-- laptop -->
 <rect x="640" y="194" width="158" height="98" rx="8" fill="#1a1626"/><rect x="648" y="202" width="142" height="82" rx="3" fill="#262038"/>
 <g><rect class="code" x="660" y="215" width="66" height="6" rx="3" fill="#ffb35c"/><rect class="code c2" x="672" y="231" width="92" height="6" rx="3" fill="#8fd3c1"/><rect class="code c3" x="672" y="247" width="58" height="6" rx="3" fill="#c7b2ff"/><rect class="code c4" x="660" y="263" width="80" height="6" rx="3" fill="#ff9d8a"/></g>
 <path d="M622 290h194l-8 10H630z" fill="#beb4cc"/>
-<!-- mug -->
-<path class="steam" d="M849 244q-8-10 0-20t0-20"/><path class="steam st2" d="M863 244q-8-10 0-20t0-20"/><path class="steam st3" d="M877 244q-8-10 0-20t0-20"/>
-<path d="M886 262h8a10 10 0 010 22h-8" fill="none" stroke="#e8735a" stroke-width="6"/>
-<path d="M838 252h50v36a12 12 0 01-12 12h-26a12 12 0 01-12-12z" fill="#e8735a"/><path d="M838 264h50v7h-50z" fill="#ffd9b0"/>
+</g>
+<g transform="translate(60 0)">
 <!-- cat -->
 <path class="tail" d="M1068 288q44 6 42-20-2-14-14-11" fill="none" stroke="#e39a55" stroke-width="15" stroke-linecap="round"/>
 <g class="breath"><path d="M966 298q-4-56 54-58t66 58z" fill="#e39a55"/><path d="M1020 241l-4 18M1040 243l-2 18M1058 252l-5 15" stroke="#b86f34" stroke-width="6" stroke-linecap="round"/></g>
@@ -70,6 +77,18 @@ text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
 <path d="M961 272q6 6 12 0M987 272q6 6 12 0" fill="none" stroke="#4a2a1c" stroke-width="3" stroke-linecap="round"/>
 <path d="M977 279h6l-3 4z" fill="#c4554a"/>
 <text class="z" x="1000" y="232" font-size="20">z</text><text class="z z2" x="1016" y="216" font-size="27">z</text>
+</g>
+<!-- coffee -->
+<circle class="glow" cx="810" cy="230" r="170" fill="url(#glow)"/>
+<path class="steam" d="M780 184q-22-24 0-48t0-48"/><path class="steam st2" d="M810 180q-24-28 0-56t0-56"/><path class="steam st3" d="M840 184q-22-24 0-48t0-48"/>
+<ellipse cx="810" cy="336" rx="112" ry="13" fill="#4f3027"/><ellipse cx="810" cy="331" rx="106" ry="13" fill="#ffe3c2"/><ellipse cx="810" cy="329" rx="72" ry="7" fill="#dcb48d"/>
+<path d="M870 226h16a30 30 0 010 62h-22" fill="none" stroke="#d9634b" stroke-width="15"/>
+<path d="M744 204v78q0 48 46 48h40q46 0 46-48v-78z" fill="#e8735a"/><path d="M756 222v56q0 30 18 38" fill="none" stroke="#ff9d86" stroke-width="7" stroke-linecap="round"/>
+<path class="heart" d="M810 300c-34-22-34-50-14-50q10 0 14 11 4-11 14-11c20 0 20 28-14 50z" fill="#ffe3c2"/>
+<ellipse cx="810" cy="204" rx="66" ry="18" fill="#ffd9b0"/><ellipse cx="810" cy="205" rx="58" ry="13.5" fill="#5a2f1d"/>
+<ellipse class="ripple" cx="810" cy="205" rx="54" ry="12" fill="none" stroke="#c98a58" stroke-width="2.5"/><ellipse class="ripple r2" cx="810" cy="205" rx="54" ry="12" fill="none" stroke="#c98a58" stroke-width="2.5"/>
+<path d="M810 213c-26-5-24-14-11-14q8 0 11 3 3-3 11-3c13 0 15 9-11 14z" fill="#f3cfa3"/>
+<g transform="translate(664 328) rotate(-18)"><ellipse rx="11" ry="7.5" fill="#3a1f16"/><path d="M-9 0q5-4 9 0t9 0" fill="none" stroke="#8a5638" stroke-width="2"/></g><g transform="translate(690 338) rotate(24)"><ellipse rx="11" ry="7.5" fill="#3a1f16"/><path d="M-9 0q5-4 9 0t9 0" fill="none" stroke="#8a5638" stroke-width="2"/></g><g transform="translate(640 341) rotate(8)"><ellipse rx="11" ry="7.5" fill="#3a1f16"/><path d="M-9 0q5-4 9 0t9 0" fill="none" stroke="#8a5638" stroke-width="2"/></g>
 <!-- title -->
 <text x="64" y="142" font-size="56" font-weight="700" fill="#fff4e2">Ismail Said</text>
 <text x="66" y="188" font-size="25" fill="#ffcf87">AI engineer &amp; data scientist</text>
