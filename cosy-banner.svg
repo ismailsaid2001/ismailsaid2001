@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-labelledby="t d">
+<title id="t">Ismail Said, AI engineer and data scientist</title>
+<desc id="d">A cosy desk at night: snow falls outside the window, a mug steams, a lamp glows and a cat sleeps beside a laptop.</desc>
+<defs>
+<linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2b2140"/><stop offset="1" stop-color="#4a2f45"/></linearGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121a3a"/><stop offset="1" stop-color="#56659f"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#ffcf87" stop-opacity=".6"/><stop offset="1" stop-color="#ffb35c" stop-opacity="0"/></radialGradient>
+<clipPath id="card"><rect width="1200" height="360" rx="18"/></clipPath>
+<clipPath id="pane"><rect x="600" y="44" width="240" height="180" rx="6"/></clipPath>
+</defs>
+<style>
+text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+.glow{animation:glow 5s ease-in-out infinite}
+.snow{fill:#fff;animation:fall 9s linear infinite}
+.s2{animation-duration:13s;opacity:.6}
+.steam{fill:none;stroke:#fff;stroke-width:4;stroke-linecap:round;opacity:0;animation:steam 4s ease-in-out infinite}
+.st2{animation-delay:1.3s}.st3{animation-delay:2.6s}
+.breath{transform-origin:1010px 292px;animation:breath 4s ease-in-out infinite}
+.tail{transform-origin:1072px 284px;animation:tail 6s ease-in-out infinite}
+.z{fill:#ffe3bd;font-weight:700;opacity:0;animation:zed 5s ease-out infinite}
+.z2{animation-delay:1.6s}
+.code{transform-box:fill-box;transform-origin:left;animation:code 8s ease-out infinite}
+.c2{animation-delay:.5s}.c3{animation-delay:1s}.c4{animation-delay:1.5s}
+.star{animation:twinkle 3s ease-in-out infinite}
+.k2{animation-delay:1.5s}
+@keyframes glow{50%{opacity:.72}}
+@keyframes fall{to{transform:translateY(190px)}}
+@keyframes steam{0%{opacity:0;transform:translateY(8px)}40%{opacity:.6}100%{opacity:0;transform:translateY(-22px)}}
+@keyframes breath{50%{transform:scale(1.015,1.05)}}
+@keyframes tail{50%{transform:rotate(-9deg)}}
+@keyframes zed{0%{opacity:0;transform:translate(0,8px)}35%{opacity:.9}100%{opacity:0;transform:translate(16px,-28px)}}
+@keyframes code{0%{transform:scaleX(0)}14%,92%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}
+@keyframes twinkle{50%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.steam{opacity:.45}.z{opacity:.7}}
+</style>
+<g clip-path="url(#card)">
+<rect width="1200" height="360" fill="url(#wall)"/>
+<!-- window -->
+<rect x="588" y="32" width="264" height="204" rx="10" fill="#8a5a44"/>
+<g clip-path="url(#pane)">
+<rect x="600" y="44" width="240" height="180" fill="url(#sky)"/>
+<circle cx="792" cy="84" r="19" fill="#ffeec9"/>
+<g fill="#fff"><circle class="star" cx="640" cy="72" r="1.8"/><circle class="star k2" cx="690" cy="92" r="1.6"/><circle class="star" cx="742" cy="64" r="1.8"/></g>
+<path d="M600 190l52-62 40 44 44-72 56 76 48-36v84H600z" fill="#1a2148"/>
+<path d="M736 100l-15 25 11 7 7-8 9 8 6-10zM652 128l-15 18 13 5 8-6 7 1z" fill="#dfe6ff"/>
+<path d="M600 208q60-20 120-4t120-6v26H600z" fill="#e8ecff"/>
+<g class="snow"><circle cx="664" cy="115" r="2.1"/><circle cx="705" cy="160" r="2.1"/><circle cx="621" cy="43" r="2.4"/><circle cx="678" cy="53" r="2.2"/><circle cx="741" cy="130" r="2.2"/><circle cx="648" cy="65" r="2.2"/><circle cx="610" cy="202" r="2.7"/><circle cx="808" cy="107" r="2.2"/><circle cx="683" cy="112" r="2.6"/><circle cx="791" cy="133" r="2.1"/><circle cx="759" cy="124" r="2.6"/><circle cx="733" cy="101" r="2.2"/><circle cx="725" cy="109" r="2.1"/><circle cx="813" cy="178" r="2.8"/><circle cx="605" cy="112" r="2.5"/><circle cx="829" cy="117" r="2.8"/><circle cx="664" cy="-75" r="2.1"/><circle cx="705" cy="-30" r="2.1"/><circle cx="621" cy="-147" r="2.4"/><circle cx="678" cy="-137" r="2.2"/><circle cx="741" cy="-60" r="2.2"/><circle cx="648" cy="-125" r="2.2"/><circle cx="610" cy="12" r="2.7"/><circle cx="808" cy="-83" r="2.2"/><circle cx="683" cy="-78" r="2.6"/><circle cx="791" cy="-57" r="2.1"/><circle cx="759" cy="-66" r="2.6"/><circle cx="733" cy="-89" r="2.2"/><circle cx="725" cy="-81" r="2.1"/><circle cx="813" cy="-12" r="2.8"/><circle cx="605" cy="-78" r="2.5"/><circle cx="829" cy="-73" r="2.8"/></g><g class="snow s2"><circle cx="734" cy="87" r="1.4"/><circle cx="757" cy="111" r="1.5"/><circle cx="645" cy="97" r="1.4"/><circle cx="812" cy="49" r="1.2"/><circle cx="722" cy="198" r="1.8"/><circle cx="736" cy="174" r="1.6"/><circle cx="783" cy="125" r="1.3"/><circle cx="776" cy="88" r="1.2"/><circle cx="655" cy="200" r="1.6"/><circle cx="674" cy="85" r="1.4"/><circle cx="795" cy="188" r="1.4"/><circle cx="746" cy="88" r="1.7"/><circle cx="629" cy="53" r="1.6"/><circle cx="675" cy="187" r="1.6"/><circle cx="734" cy="-103" r="1.4"/><circle cx="757" cy="-79" r="1.5"/><circle cx="645" cy="-93" r="1.4"/><circle cx="812" cy="-141" r="1.2"/><circle cx="722" cy="8" r="1.8"/><circle cx="736" cy="-16" r="1.6"/><circle cx="783" cy="-65" r="1.3"/><circle cx="776" cy="-102" r="1.2"/><circle cx="655" cy="10" r="1.6"/><circle cx="674" cy="-105" r="1.4"/><circle cx="795" cy="-2" r="1.4"/><circle cx="746" cy="-102" r="1.7"/><circle cx="629" cy="-137" r="1.6"/><circle cx="675" cy="-3" r="1.6"/></g>
+</g>
+<path d="M717 44h6v180h-6zM600 131h240v6H600z" fill="#8a5a44"/>
+<rect x="578" y="232" width="284" height="12" rx="4" fill="#a56f52"/>
+<!-- lamp -->
+<circle class="glow" cx="930" cy="150" r="190" fill="url(#glow)"/>
+<path d="M927 148h6v146h-6z" fill="#c99a6b"/><ellipse cx="930" cy="296" rx="32" ry="7" fill="#c99a6b"/>
+<path d="M906 92h48l24 62h-96z" fill="#ffcf87"/>
+<!-- desk -->
+<rect y="296" width="1200" height="64" fill="#6e4536"/><rect y="296" width="1200" height="7" fill="#96604a"/>
+<!-- laptop -->
+<rect x="640" y="194" width="158" height="98" rx="8" fill="#1a1626"/><rect x="648" y="202" width="142" height="82" rx="3" fill="#262038"/>
+<g><rect class="code" x="660" y="215" width="66" height="6" rx="3" fill="#ffb35c"/><rect class="code c2" x="672" y="231" width="92" height="6" rx="3" fill="#8fd3c1"/><rect class="code c3" x="672" y="247" width="58" height="6" rx="3" fill="#c7b2ff"/><rect class="code c4" x="660" y="263" width="80" height="6" rx="3" fill="#ff9d8a"/></g>
+<path d="M622 290h194l-8 10H630z" fill="#beb4cc"/>
+<!-- mug -->
+<path class="steam" d="M849 244q-8-10 0-20t0-20"/><path class="steam st2" d="M863 244q-8-10 0-20t0-20"/><path class="steam st3" d="M877 244q-8-10 0-20t0-20"/>
+<path d="M886 262h8a10 10 0 010 22h-8" fill="none" stroke="#e8735a" stroke-width="6"/>
+<path d="M838 252h50v36a12 12 0 01-12 12h-26a12 12 0 01-12-12z" fill="#e8735a"/><path d="M838 264h50v7h-50z" fill="#ffd9b0"/>
+<!-- cat -->
+<path class="tail" d="M1068 288q44 6 42-20-2-14-14-11" fill="none" stroke="#e39a55" stroke-width="15" stroke-linecap="round"/>
+<g class="breath"><path d="M966 298q-4-56 54-58t66 58z" fill="#e39a55"/><path d="M1020 241l-4 18M1040 243l-2 18M1058 252l-5 15" stroke="#b86f34" stroke-width="6" stroke-linecap="round"/></g>
+<path d="M950 264l3-25 18 13h18l18-13 3 25z" fill="#e39a55"/><ellipse cx="980" cy="275" rx="33" ry="24" fill="#e39a55"/>
+<path d="M957 246l1 11 8-5zM1003 246l-1 11-8-5z" fill="#ffb9a0"/>
+<path d="M961 272q6 6 12 0M987 272q6 6 12 0" fill="none" stroke="#4a2a1c" stroke-width="3" stroke-linecap="round"/>
+<path d="M977 279h6l-3 4z" fill="#c4554a"/>
+<text class="z" x="1000" y="232" font-size="20">z</text><text class="z z2" x="1016" y="216" font-size="27">z</text>
+<!-- title -->
+<text x="64" y="142" font-size="56" font-weight="700" fill="#fff4e2">Ismail Said</text>
+<text x="66" y="188" font-size="25" fill="#ffcf87">AI engineer &amp; data scientist</text>
+<text x="66" y="224" font-size="21" fill="#e2d3e6">LLM agents, RAG, forecasting</text>
+</g>
+</svg>
