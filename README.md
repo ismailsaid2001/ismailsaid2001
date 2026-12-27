@@ -1,4 +1,4 @@
-# Hi, I'm Ismail 👋
+![Ismail Said, AI engineer and data scientist: a cosy desk at night with falling snow and a sleeping cat](./cosy-banner.svg)
 
 **AI engineer and data scientist in Grenoble, France.** I build LLM agents, RAG systems and forecasting pipelines, and I take them from notebook to production.
 
